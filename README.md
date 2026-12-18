@@ -58,6 +58,7 @@ If I did it twice, it's automated by the third time.
 		<td><b>🔧 IaC</b></td>
 		<td>
 			<img src="https://img.shields.io/badge/-Terraform-5A3A7A?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+			<img src="https://img.shields.io/badge/-OpenTofu-8A7A2A?style=flat-square&logo=opentofu&logoColor=white" alt="OpenTofu"/>
 			<img src="https://img.shields.io/badge/-Pulumi-5A3A6A?style=flat-square&logo=pulumi&logoColor=white" alt="Pulumi"/>
 			<img src="https://img.shields.io/badge/-Ansible-8B3A3A?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
 			<img src="https://img.shields.io/badge/-CloudFormation-3D5A80?style=flat-square&logoColor=white" alt="AWS CloudFormation"/>
