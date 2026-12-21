@@ -15,7 +15,7 @@ If I did it twice, it's automated by the third time.
 		<td>
 			<img src="https://img.shields.io/badge/-AWS-3D5A80?style=flat-square&logoColor=white" alt="AWS"/>
 			<img src="https://img.shields.io/badge/-Google_Cloud-4A7FB5?style=flat-square&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
-			<img src="https://img.shields.io/badge/-OCI-3D5A80?style=flat-square&logoColor=white" alt="Oracle Cloud Infrastructure"/>
+			<img src="https://img.shields.io/badge/-OCI-8B3A3A?style=flat-square&logoColor=white" alt="Oracle Cloud Infrastructure"/>
 		</td>
 	</tr>
 	<tr>
